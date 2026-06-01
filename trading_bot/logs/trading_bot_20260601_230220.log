@@ -1,0 +1,7 @@
+2026-06-01 23:02:20 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230220.log
+2026-06-01 23:02:21 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230220.log
+2026-06-01 23:02:21 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230220.log
+2026-06-01 23:02:21 | INFO     | cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230220.log
+2026-06-01 23:02:21 | INFO     | bot.client | __init__:49 | Binance Futures client initialized
+2026-06-01 23:02:22 | INFO     | bot.client | test_connectivity:136 | ✓ API connectivity test passed
+2026-06-01 23:02:22 | INFO     | bot.client | get_account_info:166 | Fetching account information...

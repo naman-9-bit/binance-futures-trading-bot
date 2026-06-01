@@ -1,0 +1,4 @@
+2026-06-01 21:14:32 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_211432.log
+2026-06-01 21:14:32 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_211432.log
+2026-06-01 21:14:32 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_211432.log
+2026-06-01 21:14:32 | INFO     | interactive_cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_211432.log

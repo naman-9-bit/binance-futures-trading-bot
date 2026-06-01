@@ -1,0 +1,9 @@
+2026-06-01 22:59:24 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225924.log
+2026-06-01 22:59:24 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225924.log
+2026-06-01 22:59:24 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225924.log
+2026-06-01 22:59:24 | INFO     | cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225924.log
+2026-06-01 22:59:24 | INFO     | bot.client | __init__:49 | Binance Futures client initialized
+2026-06-01 22:59:24 | INFO     | bot.orders | __init__:27 | OrderManager initialized
+2026-06-01 22:59:24 | INFO     | bot.validators | validate_order_params:184 | Validating order parameters...
+2026-06-01 22:59:24 | ERROR    | bot.orders | place_order:171 | Validation Error: Price is required for LIMIT orders
+2026-06-01 22:59:24 | ERROR    | cli | main:390 | Operation failed: Price is required for LIMIT orders

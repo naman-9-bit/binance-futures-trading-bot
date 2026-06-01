@@ -1,0 +1,14 @@
+2026-06-01 23:02:38 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230238.log
+2026-06-01 23:02:38 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230238.log
+2026-06-01 23:02:38 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230238.log
+2026-06-01 23:02:38 | INFO     | cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230238.log
+2026-06-01 23:02:38 | INFO     | bot.client | __init__:49 | Binance Futures client initialized
+2026-06-01 23:02:38 | INFO     | bot.orders | __init__:27 | OrderManager initialized
+2026-06-01 23:02:38 | INFO     | bot.validators | validate_order_params:184 | Validating order parameters...
+2026-06-01 23:02:38 | INFO     | bot.validators | validate_order_params:196 | ✓ All parameters validated successfully
+2026-06-01 23:02:38 | INFO     | bot.orders | print_order_summary:66 | Order Summary: MARKET BUY 0.001 BTCUSDT @ MARKET
+2026-06-01 23:02:38 | INFO     | bot.orders | place_order:150 | Submitting order to Binance...
+2026-06-01 23:02:38 | INFO     | bot.client | place_order:223 | Placing MARKET BUY order for 0.001 BTCUSDT
+2026-06-01 23:02:40 | INFO     | bot.client | place_order:227 | ✓ Order placed successfully | Order ID: 13716048123
+2026-06-01 23:02:40 | INFO     | bot.orders | print_order_response:113 | Order Response: {'orderId': 13716048123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'K2Ky6aW6WYrSY6XHjvGfTQ', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780335161146}
+2026-06-01 23:02:40 | INFO     | bot.orders | place_order:164 | Order placement completed successfully

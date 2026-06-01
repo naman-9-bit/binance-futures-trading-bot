@@ -1,0 +1,14 @@
+2026-06-01 23:02:44 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230244.log
+2026-06-01 23:02:44 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230244.log
+2026-06-01 23:02:44 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230244.log
+2026-06-01 23:02:44 | INFO     | cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230244.log
+2026-06-01 23:02:44 | INFO     | bot.client | __init__:49 | Binance Futures client initialized
+2026-06-01 23:02:44 | INFO     | bot.orders | __init__:27 | OrderManager initialized
+2026-06-01 23:02:44 | INFO     | bot.validators | validate_order_params:184 | Validating order parameters...
+2026-06-01 23:02:44 | INFO     | bot.validators | validate_order_params:196 | ✓ All parameters validated successfully
+2026-06-01 23:02:44 | INFO     | bot.orders | print_order_summary:66 | Order Summary: LIMIT SELL 0.01 ETHUSDT @ 2000.0
+2026-06-01 23:02:44 | INFO     | bot.orders | place_order:150 | Submitting order to Binance...
+2026-06-01 23:02:44 | INFO     | bot.client | place_order:223 | Placing LIMIT SELL order for 0.01 ETHUSDT
+2026-06-01 23:02:45 | INFO     | bot.client | place_order:227 | ✓ Order placed successfully | Order ID: 8933633243
+2026-06-01 23:02:45 | INFO     | bot.orders | print_order_response:113 | Order Response: {'orderId': 8933633243, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'UuDihcQJbYYgvdDVQ0Rw1d', 'price': '2000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780335166677}
+2026-06-01 23:02:45 | INFO     | bot.orders | place_order:164 | Order placement completed successfully

@@ -1,0 +1,6 @@
+2026-06-01 22:58:58 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225858.log
+2026-06-01 22:58:58 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225858.log
+2026-06-01 22:58:58 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225858.log
+2026-06-01 22:58:58 | INFO     | cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_225858.log
+2026-06-01 22:58:58 | INFO     | bot.client | __init__:49 | Binance Futures client initialized
+2026-06-01 22:58:58 | INFO     | bot.client | get_current_price:179 | Fetching current price for BTCUSDT...

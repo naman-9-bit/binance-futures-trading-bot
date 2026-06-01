@@ -1,0 +1,13 @@
+2026-06-01 23:02:49 | INFO     | bot.client | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230249.log
+2026-06-01 23:02:49 | INFO     | bot.validators | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230249.log
+2026-06-01 23:02:49 | INFO     | bot.orders | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230249.log
+2026-06-01 23:02:49 | INFO     | cli | setup_logger:75 | Logging initialized. Log file: C:\Users\DELL\Desktop\trading_bot\logs\trading_bot_20260601_230249.log
+2026-06-01 23:02:49 | INFO     | bot.client | __init__:49 | Binance Futures client initialized
+2026-06-01 23:02:49 | INFO     | bot.orders | __init__:27 | OrderManager initialized
+2026-06-01 23:02:49 | INFO     | bot.validators | validate_order_params:184 | Validating order parameters...
+2026-06-01 23:02:49 | INFO     | bot.validators | validate_order_params:196 | ✓ All parameters validated successfully
+2026-06-01 23:02:49 | INFO     | bot.orders | print_order_summary:66 | Order Summary: STOP_MARKET SELL 0.001 BTCUSDT @ MARKET
+2026-06-01 23:02:49 | INFO     | bot.orders | place_order:150 | Submitting order to Binance...
+2026-06-01 23:02:49 | INFO     | bot.client | place_order:223 | Placing STOP_MARKET SELL order for 0.001 BTCUSDT
+2026-06-01 23:02:50 | ERROR    | bot.orders | place_order:177 | Order Failed: API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-06-01 23:02:50 | ERROR    | cli | main:390 | Operation failed: API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
